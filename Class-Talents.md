@@ -1,5 +1,9 @@
 # Talents
 
+* 9 talent pts total (tentatively 1 at 4 and then every 2 levels up to level 20) with most -  if not all - talents capping at 3 pts
+* a general talent list at least as a bandied if not a fully fleshed out idea later, at least 5 talents per class that aren't 'boring' or purely bigger number
+* First 3 to work on are probably Shaman, Cleric, and Polt, Weapon master is a close 4th too
+
 ## Polt
 
 _'Supersize me'_
