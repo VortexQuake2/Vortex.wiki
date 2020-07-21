@@ -8,7 +8,21 @@ All the commands in these section require administrator privileges to run, and a
 
 In addition to admin privileges, all of these have the `admincmd` prefix.
 
-A level 999 admin can bypass the rune level requirements.
+* A level 999 admin can bypass the rune level requirements.
+* Administrators can bypass the level cap.
+* Administrators can use autoaim, lockon `lockon_on, lockon_off, lockon_crosshair`, deathray, healray and lessdeadlyray.
+* Administrators can use the medic commander skin.
+* Administrators will not be chat protected.
+* Administrators do not get kicked out for inactivity.
+* A level 11 administrator will have their ping displayed in a range from 300 to 400 at random.
+* Administrators can use god mode, give, noclip commands. `god`, `give`, `noclip`
+* Administrators can use the `monster attack` command.
+* Admins will never be disallowed entry into a CTF or DOM game.
+* Level 1000+ administrators can upgrade abilities past their softmax.
+* Administrators can see IPs in the vrxid menu.
+* Administrators cannot be muted.
+* They can use the `teleport_rnd` command to be teleported to any spot in the map at random.
+
 
 --- 
 
@@ -74,13 +88,13 @@ Gives boss level to a joined player given the name and level.
 
 `admincmd addexp <name> <level>`
 
-Adds experience to a joined player given the name and level.
+Adds experience to a joined player given the name and level. Needs admin level to be greater than 9.
 
 --- 
 
 `admincmd srune <weapon/class/combo/unique> <quality>`  // Uniques are specific to the number
 
-Spawns a rune of the given type. Quality is the target level, or the index of the unique rune.
+Spawns a rune of the given type. Quality is the target level, or the index of the unique rune. Needs admin level to be greater than 9.
 
 --- 
 
@@ -110,7 +124,7 @@ Place the flag in the current position. Needs admin level of the person setting 
 
 `admincmd lua <code>`
 
-Runs the specified code through the internal lua state.
+Runs the specified code through the internal lua state. Needs admin level to be greater than 1.
 
 ## Grid
 
