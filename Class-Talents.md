@@ -22,3 +22,20 @@ Work on it as pairings not individuals, such as, both Tank and Beserker morph wi
 _'Rage'_
 
 Turns character a dark red when Fury is proc' and now has thorns enabled for same duration as Fury (damage received is sent back to the dealer by .25% or so)
+
+_'Obsidian'_
+Flame- Old ice talent: Chance to do a 15/30/45 damage pulse from the totem
+
+Ice- Gives a 8/16/25% chance when attacking a target under the effects of ice totem to hold them in place (move speed reduced by 100%) for 1-3 seconds and they can still attack/move
+
+_'Erosion'_
+
+Wind - Gives a 8/16/25% chance when taking damage that your totem will take the remaining damage that you would have taken. If damage is more than totems HP then you take the remainder. Ex. 300 dmg rail hits you and your totem can only take 200 dmg before it dies then you will take 100 dmg.
+
+Stone - 11/222/33% resist that stacks with fury + salv but not the Resist ability. Totem also gets a 20/40/60% chance to teleport to you if you leave its radius.
+
+_'Twilight'_
+
+Darkness - 22/44/66% vamp past max health
+
+Nature - 10/20/30 cubes given per tick
