@@ -4,6 +4,12 @@
 * a general talent list at least as a bandied if not a fully fleshed out idea later, at least 5 talents per class that aren't 'boring' or purely bigger number
 * First 3 to work on are probably Shaman, Cleric, and Polt, Weapon master is a close 4th too
 
+## General
+
+* trade a talent point for an ability point
+* increase rune rate
+* increase credit gain
+
 ## Polt
 
 _'Supersize me'_
@@ -66,7 +72,11 @@ Nature - 10/20/30 cubes given per tick
 
 * remove summonable removed bonuses for acid in favor of a small aoe effect
 * talent to make spores recallable at will
-
+* obstacle slide or launch, something that'll give it more function than just being there
+* summon an obstacle and use it as a bowling ball
+* for healer, something to teleport it with you
+* "repellent" making cocoons get ignored by ai - they still get hurt in case there's piercing damage etc but it's no longer something they'll primarily target
+* event horizon: make wormhole free
 ## Knight
 
 _'Backwards'_
@@ -77,11 +87,16 @@ _'Hook'_
 
 Hook now pulls enemies towards you
 
+_'Other ideas'_
+
+buff for salvation of sorts
+
+
 ## Cleric
 
 * triple jump?
 
 ## Mage
 
-*telefrag for mage; if the spot occupied by the teleport has a player, it deals damage, damage increases by talent level
+* telefrag for mage; if the spot occupied by the teleport has a player, it deals damage, damage increases by talent level
 alt. make a small shockwave of damage near the teleport destination
