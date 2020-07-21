@@ -10,71 +10,103 @@ In addition to admin privileges, all of these have the `admincmd` prefix.
 
 A level 999 admin can bypass the rune level requirements.
 
+--- 
+
 `admincmd reset_player`
 
 Completely wipes a character and restarts it to the start level. Requires administrator level over 9.
 
-`admincmd boss`
+--- 
 
 `admincmd sky <sky>`
 
 Replace the active sky to what you write.
 
+--- 
+
 `admincmd break`
 
-Windows only, forces a debugger breakpoint, if one is attached.
+Windows only, forces a debugger breakpoint, if one is attached. Set timeout and cl_timeout to 0 on the client side.
+
+--- 
 
 `admincmd closestnavi`
 
 Prints the location of the closest navi that constitutes a start navi and displays a brief bfg blast on its location.
 
+--- 
+
 `admincmd closestnaviany`
 
 Prints the location of the closest navi regardless of whether it's a start navi or not, and displays a brief bfg blast on its location. Also prints what it is targeted by, and briefly displays a line to its target.
+
+--- 
 
 `admincmd closestpspawn`
 
 Prints the location of the closest player spawn in invasion mode. Displays a brief bfg blast.
 
+--- 
+
 `admincmd reloadvars`
 
 Reloads all internal balance variables from the lua interpreter's state. Doesn't actually run the variables script nor the initgame script again though.
+
+--- 
 
 `admincmd crashserv`
 
 Debug only. Crashes the server. Useful for testing if core dumps work correctly in linux.
 
+--- 
+
 `admincmd pickent`
 
 Display the memory address, class name of the entity you're pointing to.
+
+--- 
 
 `admincmd boss <name> <level>`
 
 Gives boss level to a joined player given the name and level.
 
+--- 
+
 `admincmd addexp <name> <level>`
 
 Adds experience to a joined player given the name and level.
+
+--- 
 
 `admincmd srune <weapon/class/combo/unique> <quality>`  // Uniques are specific to the number
 
 Spawns a rune of the given type. Quality is the target level, or the index of the unique rune.
 
+--- 
+
 `admincmd title <name> <title>`
 
 Gives the given title to the joined player given by the name.
+
+--- 
 
 `admincmd incinv`
 
 Increases the current invasion level.
 
+--- 
+
 `admincmd admin <name> <level>`
 
 Gives the given administrator level to the joined player given by the name. Needs admin level of the person setting it to be > 9.
 
+--- 
+
 `admincmd setflag <team>`
 
 Place the flag in the current position. Needs admin level of the person setting it to be > 9. Team can be 1 (red= or 2 (blue).
+
+--- 
 
 `admincmd lua <code>`
 
@@ -221,9 +253,3 @@ Reloads all map lists.
 `sv saveplayers`
 
 Saves all players. Useful if you're about to kill the server.
-
----
-
-
-* gamemap q2dm1
-* dm_monsters 0
