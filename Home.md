@@ -10,4 +10,4 @@ Increases size of polt hitbox 1.5x-2.0x & physical appearance while also increas
 
 _'Rage'_
 
-Turns character a dark red and now has thorns enabled (damage received is sent back to the dealer by .25% or so)
+Turns character a dark red when Fury is proc' and now has thorns enabled for same duration as Fury (damage received is sent back to the dealer by .25% or so)
