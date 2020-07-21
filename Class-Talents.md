@@ -66,3 +66,9 @@ Nature - 10/20/30 cubes given per tick
 
 * remove summonable removed bonuses for acid in favor of a small aoe effect
 * talent to make spores recallable at will
+
+## Knight
+
+_'Backwards'_
+
+Reverse boost, boosts throws you forward and reverse boost lets you retreat
