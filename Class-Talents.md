@@ -24,6 +24,7 @@ _'Rage'_
 Turns character a dark red when Fury is proc' and now has thorns enabled for same duration as Fury (damage received is sent back to the dealer by .25% or so)
 
 _'Obsidian'_
+
 Flame- Old ice talent: Chance to do a 15/30/45 damage pulse from the totem
 
 Ice- Gives a 8/16/25% chance when attacking a target under the effects of ice totem to hold them in place (move speed reduced by 100%) for 1-3 seconds and they can still attack/move
@@ -39,3 +40,20 @@ _'Twilight'_
 Darkness - 22/44/66% vamp past max health
 
 Nature - 10/20/30 cubes given per tick
+
+## Weapon master
+
+* enable rockets that follow the player's crosshair
+* enable fast weapon switching
+* enable bfg pull
+* further reduces spread of sg/ssg
+* removes ammo limit of blaster
+* removes slowdown when using assault cannon
+* reduce rev down time of hyperblaster
+* makes detpipes autodetonate when targets are close
+* make 20mm shootable in the ai
+
+## Alien
+
+* remove summonable removed bonuses for acid in favor of a small aoe effect
+* talent to make spores recallable at will
