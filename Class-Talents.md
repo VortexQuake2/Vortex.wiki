@@ -9,6 +9,7 @@
 * trade a talent point for an ability point
 * increase rune rate
 * increase credit gain
+* Rune hoarder reduced rune pickup delay and a few frames of invincibility
 
 ## Polt
 
