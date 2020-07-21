@@ -14,7 +14,8 @@ _'Chief'_
 
 Turns polt into a boss (must be morphed) for X amount of time (10 seconds?) HP increases, damage etc, must be below <50% HP to activate it and cooldown is high (1 minute?) - boss spawn depends on what you are morphed as, if you are a tank, you will be a commander. 
 
-Maybe we can introduce new bosses and polts can morph into those bosses depending on what they are currently morphed as.
+Maybe we can introduce new bosses and polts can morph into those bosses depending on what they are currently morphed as. 
+Work on it as pairings not individuals, such as, both Tank and Beserker morph will be a commander, Brain and Mutant will be a Makron, etc.
 
 ## Shaman
 
