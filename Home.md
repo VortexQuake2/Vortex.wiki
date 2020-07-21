@@ -1,5 +1,5 @@
-== Table of contents ==
+# Table of contents
 
-*[[Admin cmds]]
+[[Admin cmds]]
 
-*[[Class Talents]]
+[[Class Talents]]
