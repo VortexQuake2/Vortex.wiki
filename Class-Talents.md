@@ -22,6 +22,10 @@ Turns polt into a boss (must be morphed) for X amount of time (10 seconds?) HP i
 Maybe we can introduce new bosses and polts can morph into those bosses depending on what they are currently morphed as. 
 Work on it as pairings not individuals, such as, both Tank and Beserker morph will be a commander, Brain and Mutant will be a Makron, etc.
 
+_'Humanize'_
+
+Allows polt to use weapons again costing the effectivity of ghost, might be fun for people that morph and unmorph around.
+
 ## Shaman
 
 _'Rage'_
