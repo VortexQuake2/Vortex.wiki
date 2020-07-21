@@ -4,7 +4,7 @@
 * a general talent list at least as a bandied if not a fully fleshed out idea later, at least 5 talents per class that aren't 'boring' or purely bigger number
 * First 3 to work on are probably Shaman, Cleric, and Polt, Weapon master is a close 4th too
 
-## Polt
+=== Polt ===
 
 _'Supersize me'_
 
@@ -26,7 +26,7 @@ _'Humanize'_
 
 Allows polt to use weapons again costing the effectivity of ghost, might be fun for people that morph and unmorph around.
 
-## Shaman
+=== Shaman ===
 
 _'Rage'_
 
@@ -62,12 +62,12 @@ Nature - 10/20/30 cubes given per tick
 * makes detpipes autodetonate when targets are close
 * make 20mm shootable in the ai
 
-## Alien
+=== Alien ===
 
 * remove summonable removed bonuses for acid in favor of a small aoe effect
 * talent to make spores recallable at will
 
-## Knight
+=== Knight ===
 
 _'Backwards'_
 
