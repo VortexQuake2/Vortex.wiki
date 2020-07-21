@@ -10,6 +10,11 @@ _'Supersize me'_
 
 Increases size of polt hitbox 1.5x-2.0x & physical appearance while also increasing damage (not sure about defense) by X amount? Same value as increase size perhaps
 
+The size increase can also increase various traits of the morph, for example:
+* Para has a longer tongue
+* Caco has a bigger skull thus a bigger radius
+* Brain has a wider pull due to increase FOV
+
 _'Chief'_
 
 Turns polt into a boss (must be morphed) for X amount of time (10 seconds?) HP increases, damage etc, must be below <50% HP to activate it and cooldown is high (1 minute?) - boss spawn depends on what you are morphed as, if you are a tank, you will be a commander. 
