@@ -10,6 +10,10 @@ _'Supersize me'_
 
 Increases size of polt hitbox 1.5x-2.0x & physical appearance while also increasing damage by X amount? Same value as increase size perhaps
 
+_'Chief'_
+
+Turns polt into a boss (must be morphed) for X amount of time (10 seconds?) HP increases, damage etc, must be below <50% HP and cooldown is high (1 minute? - boss spawn depends on what you are morphed as, if you are a tank, you will be a commander. Maybe we can introduce new bosses and polts can morph into those bosses depending on what they are currently morphed as.
+
 ## Shaman
 
 _'Rage'_
