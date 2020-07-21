@@ -4,7 +4,7 @@
 * a general talent list at least as a bandied if not a fully fleshed out idea later, at least 5 talents per class that aren't 'boring' or purely bigger number
 * First 3 to work on are probably Shaman, Cleric, and Polt, Weapon master is a close 4th too
 
-## Polt
+## [[Polt]]
 
 _'Supersize me'_
 
