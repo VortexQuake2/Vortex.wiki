@@ -101,3 +101,8 @@ buff for salvation of sorts
 * telefrag for mage; if the spot occupied by the teleport has a player, it deals damage, damage increases by talent level
 alt. make a small shockwave of damage near the teleport destination
 * overload/overclock - no cool down on spells for X amount of time
+* buff - increase magic damage by 100% for X amount of time
+
+## Vampire
+
+*  leeching conversion: once the conversion ends steal % of the targets health and restore it
