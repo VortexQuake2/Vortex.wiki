@@ -72,3 +72,16 @@ Nature - 10/20/30 cubes given per tick
 _'Backwards'_
 
 Reverse boost, boosts throws you forward and reverse boost lets you retreat
+
+_'Hook'_
+
+Hook now pulls enemies towards you
+
+## Cleric
+
+* triple jump?
+
+## Mage
+
+*telefrag for mage; if the spot occupied by the teleport has a player, it deals damage, damage increases by talent level
+alt. make a small shockwave of damage near the teleport destination
