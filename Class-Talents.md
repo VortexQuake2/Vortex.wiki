@@ -8,7 +8,7 @@
 
 _'Supersize me'_
 
-Increases size of polt hitbox 1.5x-2.0x & physical appearance while also increasing damage and defense by X amount? Same value as increase size perhaps
+Increases size of polt hitbox 1.5x-2.0x & physical appearance while also increasing damage (not sure about defense) by X amount? Same value as increase size perhaps
 
 _'Chief'_
 
