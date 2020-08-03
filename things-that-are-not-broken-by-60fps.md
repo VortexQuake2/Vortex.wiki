@@ -9,3 +9,4 @@
 - pc regen
 - yang
 - mind absorb, i think
+- g_flame
