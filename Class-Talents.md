@@ -107,3 +107,7 @@ alt. make a small shockwave of damage near the teleport destination
 ## Vampire
 
 *  leeching conversion: once the conversion ends steal % of the targets health and restore it
+
+## Engineer
+
+* upgrading power screen on sentry (uses cells to replenish) - 3/3 & every point = 100 cells
