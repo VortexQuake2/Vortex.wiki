@@ -3,7 +3,8 @@
 - boost
 - ammo regen
 - plague
-- curses
+- at least most curses
+- life drain
 - auras (i think)
 - pc regen
 - yang
