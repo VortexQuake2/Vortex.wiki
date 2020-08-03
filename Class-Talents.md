@@ -99,6 +99,7 @@ buff for salvation of sorts
 * holy freeze has a chance to freeze an enemy  for .5 seconds
 * salvation has the chance to cause holy shock to surrounding enemies
 * healing aura - transforms the healing ability into an aura  (scales appropriately)
+* bless aura (.25% effective)
 
 ## Mage
 
