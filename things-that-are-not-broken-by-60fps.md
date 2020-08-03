@@ -8,3 +8,4 @@
 - auras (i think)
 - pc regen
 - yang
+- mind absorb, i think
