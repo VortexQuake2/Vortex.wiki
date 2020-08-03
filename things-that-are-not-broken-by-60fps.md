@@ -2,6 +2,6 @@
 - grapple
 - boost
 - ammo regen
-
+- plague
 - curses
 - auras (i think)
