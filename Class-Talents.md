@@ -114,3 +114,4 @@ alt. make a small shockwave of damage near the teleport destination
 ## Engineer
 
 * upgrading power screen on sentry (uses cells to replenish) - 3/3 & every point = 100 cells
+* fix laser trap - supposed to have lasers spring out from it?.. OR REMOVE all together OR modify it where it pops up and spins lasers around in a small diameter 
