@@ -6,3 +6,4 @@
 - curses
 - auras (i think)
 - pc regen
+- yang
