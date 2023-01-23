@@ -24,7 +24,7 @@ EXAMPLE:
 "classname" "info_player_invasion"  
 }  
 
-# info_monster_invasion
+## info_monster_invasion
 
 SIZE:
 ** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see. Ensure there is plenty of room above and to the sides of this entity to allow for large monsters (i.e. bosses) to spawn. For reference, the largest monster (Jorg) is 160 units wide and 140 units tall.
