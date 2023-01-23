@@ -3,3 +3,5 @@
 [[Admin cmds]]
 
 [[Class Talents]]
+
+[[Mapping]]
