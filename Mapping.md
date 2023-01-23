@@ -5,8 +5,8 @@ Vortex Invasion Mode, Special Map Entity List
 
 SIZE:
 ** This entity is the size of a standard player spawn, and **should be placed 25 units off the floor, and at least 32 units away from any walls**.
-mins -32, -32, -24
-maxs 32, 32, -16
+`mins -32, -32, -24`
+`maxs 32, 32, -16`
 
 DESCRIPTION:
 This is a destructible entity that spawns with 1000hp and is used as player spawn points in Invasion mode. The spawns will only spawn players once every few seconds, and will not spawn anyone if they are currently occupied. If no spawns are available when a player dies, then they will stay dead until a spawn is available. Players must defend these spawns at all costs. If all of them are destroyed, the map immediately ends and no bonus points are awarded. If the timelimit is reached on a map, then players gain bonus experience proportional to the number of spawn points that are still alive. For example, if 2/4 spawns are still alive at the end of the map, then players are awarded 50% of the maximum bonus points.
@@ -17,11 +17,11 @@ PROPERTIES:
 * origin - the exact location where the entity will be placed in the map
 
 EXAMPLE:
-{
-"angle" "180"
-"origin" "3632 -2244 408"
-"classname" "info_player_invasion"
-}
+`{`
+`"angle" "180"`
+`"origin" "3632 -2244 408"`
+`"classname" "info_player_invasion"`
+`}`
 
 # info_monster_invasion
 
@@ -39,12 +39,12 @@ PROPERTIES:
 * style - 1=spawn only flying monsters, 2=spawn only easy mode monsters, 3=spawn only hard mode monsters
 
 EXAMPLE:
-{
-"angle" "0"
-"origin" "15 -2543 263"
-"classname" "info_monster_invasion"
-"count" "20"
-}
+`{`
+`"angle" "0"`
+`"origin" "15 -2543 263"`
+`"classname" "info_monster_invasion"`
+`"count" "20"`
+`}`
 
 # inv_defenderspawn
 SIZE:
@@ -62,14 +62,14 @@ PROPERTIES:
 * sounds - the monster type (mtype) to spawn (1=gunner, 2=parasite, 3=bitch, 4=brain, 5=medic, 6=tank, 7=mutant, 8=gladiator, 9=berserker, 10=soldier, 11=enforcer/infantry, 12=flyer, 13=floater, 14=hover)
 
 EXAMPLE:
-{
- "classname" "inv_defenderspawn"
- "angle" "180"
- "count" "20"
- "style" "1"
- "sounds" "6"
- "origin" "3360 64 -408"
-}
+`{`
+ `"classname" "inv_defenderspawn"`
+ `"angle" "180"`
+ `"count" "20"`
+ `"style" "1"`
+ `"sounds" "6"`
+ `"origin" "3360 64 -408"`
+`}`
 
 # navi_monster_invasion
 
@@ -87,20 +87,20 @@ PROPERTIES:
 
 EXAMPLE:
 ** This is an example of 3 navis chained together, with n1 being the start and n3 being the end
-{
-"origin" "2680 -3433 391"
-"targetname" "n1"
-"target" "n2"
-"classname" "navi_monster_invasion"
-}
-{
-"origin" "2813 -3073 391"
-"targetname" "n2"
-"target" "n3"
-"classname" "navi_monster_invasion"
-}
-{
-"origin" "3542 -3035 391"
-"targetname" "n3"
-"classname" "navi_monster_invasion"
-}
+`{`
+`"origin" "2680 -3433 391"`
+`"targetname" "n1"`
+`"target" "n2"`
+`"classname" "navi_monster_invasion"`
+`}`
+`{`
+`"origin" "2813 -3073 391"`
+`"targetname" "n2"`
+`"target" "n3"`
+`"classname" "navi_monster_invasion"`
+`}`
+`{`
+`"origin" "3542 -3035 391"`
+`"targetname" "n3"`
+`"classname" "navi_monster_invasion"`
+`}`
