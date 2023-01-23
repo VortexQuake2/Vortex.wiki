@@ -6,7 +6,7 @@ Vortex Invasion Mode, Special Map Entity List
 SIZE:
 ** This entity is the size of a standard player spawn, and **should be placed 25 units off the floor, and at least 32 units away from any walls**.
 
-`mins -32, -32, -24
+`mins -32, -32, -24  
 maxs 32, 32, -16`
 
 DESCRIPTION:
