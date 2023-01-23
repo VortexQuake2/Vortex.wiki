@@ -1,12 +1,7 @@
-===============================================
+
 Vortex Invasion Mode, Special Map Entity List
-By GHz (ghz@planetquake.com)
 
-http://www.planetquake.com/vortex
-Last Updated: 3/26/2006
-===============================================
-
-info_player_invasion
+# info_player_invasion
 
 SIZE:
 ** This entity is the size of a standard player spawn, and should be placed 25 units off the floor, and at least 32 units away from any walls.
@@ -28,7 +23,7 @@ EXAMPLE:
 "classname" "info_player_invasion"
 }
 
-info_monster_invasion
+# info_monster_invasion
 
 SIZE:
 ** This entity has no size, it is just a point, but it should be placed 8 units off the floor so it is easier for monsters to see.
@@ -50,7 +45,7 @@ EXAMPLE:
 "count" "20"
 }
 
-inv_defenderspawn
+# inv_defenderspawn
 SIZE:
 ** This entity has no size, it is just a point, but it should be placed 8 units off the floor so it is easier for monsters to see.
 
@@ -75,7 +70,7 @@ EXAMPLE:
  "origin" "3360 64 -408"
 }
 
-navi_monster_invasion
+# navi_monster_invasion
 
 SIZE:
 ** This entity has no size, it is just a point, but it should be placed 8 units off the floor so it is easier for monsters to see.
