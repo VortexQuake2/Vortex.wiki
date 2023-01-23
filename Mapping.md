@@ -18,11 +18,11 @@ PROPERTIES:
 * origin - the exact location where the entity will be placed in the map
 
 EXAMPLE:
-`{`
-`"angle" "180"`
-`"origin" "3632 -2244 408"`
-`"classname" "info_player_invasion"`
-`}`
+{  
+"angle" "180"  
+"origin" "3632 -2244 408"  
+"classname" "info_player_invasion"  
+}  
 
 # info_monster_invasion
 
