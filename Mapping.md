@@ -4,7 +4,7 @@ Vortex Invasion Mode, Special Map Entity List
 # info_player_invasion
 
 SIZE:
-** This entity is the size of a standard player spawn, and should be placed 25 units off the floor, and at least 32 units away from any walls.
+** This entity is the size of a standard player spawn, and **should be placed 25 units off the floor, and at least 32 units away from any walls**.
 mins -32, -32, -24
 maxs 32, 32, -16
 
@@ -26,10 +26,10 @@ EXAMPLE:
 # info_monster_invasion
 
 SIZE:
-** This entity has no size, it is just a point, but it should be placed 8 units off the floor so it is easier for monsters to see.
+** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see. Ensure there is plenty of room above and to the sides of this entity to allow for large monsters (i.e. bosses) to spawn. For reference, the largest monster (Jorg) is 160 units wide and 140 units tall.
 
 DESCRIPTION:
-An invisible, indestructable entity where monsters will spawn after pre-game ends in Invasion mode. Monsters that spawn from this entity will automatically look for and follow navigational points.
+An invisible, indestructible entity where monsters will spawn after pre-game ends in Invasion mode. Monsters that spawn from this entity will automatically look for and follow navigational points.
 
 PROPERTIES:
 classname
@@ -58,7 +58,7 @@ angle - yaw angle monster will face when spawned
 origin - the exact location where the entity will be placed in the map
 count - number of frames of invincibility and quad damage monster will spawn with; there are 10 frames per second, so 1 second of quad+invin is 10 frames
 style - using any non-zero number will  tell the spawned monster to stand ground
-sounds - the monster type (mtype) to spawn (1=gunner, 2=parasite, 3=bitch, 4=brain, 5=medic, 6=tank, 7=mutant, 8=gladiator, 9=soldier)
+sounds - the monster type (mtype) to spawn (1=gunner, 2=parasite, 3=bitch, 4=brain, 5=medic, 6=tank, 7=mutant, 8=gladiator, 9=berserker, 10=soldier, 11=enforcer/infantry, 12=flyer, 13=floater, 14=hover)
 
 EXAMPLE:
 {
