@@ -40,13 +40,12 @@ PROPERTIES:
 * style - 1=spawn only flying monsters, 2=spawn only easy mode monsters, 3=spawn only hard mode monsters
 
 EXAMPLE:  
-{  
+```{  
 "angle" "0"  
 "origin" "15 -2543 263"  
 "classname" "info_monster_invasion"  
 "count" "20"  
-}  
-
+}```
 ## inv_defenderspawn
 SIZE:
 ** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see.
