@@ -1,5 +1,5 @@
 
-Vortex Invasion Mode, Special Map Entity List
+## Vortex Invasion Mode, Special Map Entity List
 
 # info_player_invasion
 
