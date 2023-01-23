@@ -1,7 +1,7 @@
 
-## Vortex Invasion Mode, Special Map Entity List
+# Vortex Invasion Mode, Special Map Entity List
 
-# info_player_invasion
+## info_player_invasion
 
 SIZE:
 ** This entity is the size of a standard player spawn, and **should be placed 25 units off the floor, and at least 32 units away from any walls**.
@@ -47,7 +47,7 @@ EXAMPLE:
 "count" "20"  
 }  
 
-# inv_defenderspawn
+## inv_defenderspawn
 SIZE:
 ** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see.
 
@@ -72,7 +72,7 @@ EXAMPLE:
  "origin" "3360 64 -408"  
 }  
 
-# navi_monster_invasion
+## navi_monster_invasion
 
 SIZE:
 ** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see. Like info_monster_invasion, you will want to ensure there is adequate room above and to the sides of the navi so that large monsters can easily navigate navi chains (described below).
