@@ -47,10 +47,10 @@ EXAMPLE:
 
 # inv_defenderspawn
 SIZE:
-** This entity has no size, it is just a point, but it should be placed 8 units off the floor so it is easier for monsters to see.
+** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see.
 
 DESCRIPTION:
-An invisible, indestructable entity where monsters will spawn after pre-game ends in Invasion mode. These monsters will not follow navigational points, but instead can be used to defend a monster base.
+An invisible, indestructible entity where monsters will spawn after pre-game ends in Invasion mode. These monsters will not follow navigational points, but instead can be used to defend a monster base.
 
 PROPERTIES:
 classname
@@ -73,10 +73,10 @@ EXAMPLE:
 # navi_monster_invasion
 
 SIZE:
-** This entity has no size, it is just a point, but it should be placed 8 units off the floor so it is easier for monsters to see.
+** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see. Like info_monster_invasion, you will want to ensure there is adequate room above and to the sides of the navi so that large monsters can easily navigate navi chains (described below).
 
 DESCRIPTION:
-An invisible, indestructable entity that monsters will follow to reach the player's base. They are chained together to create paths, where one navi points to another, and so on until the final one is reached (this is determined as the navi that doesn't point to another navi).
+An invisible, indestructible entity that monsters will follow to reach the player's base. They are chained together (navi chains) to create paths, where one navi points to another, and so on until the final one is reached (this is determined as the navi that doesn't point to another navi).
 
 PROPERTIES:
 classname
