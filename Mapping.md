@@ -29,13 +29,14 @@ SIZE:
 ** This entity has no size, it is just a point, but **it should be placed 8 units off the floor** so it is easier for monsters to see. Ensure there is plenty of room above and to the sides of this entity to allow for large monsters (i.e. bosses) to spawn. For reference, the largest monster (Jorg) is 160 units wide and 140 units tall.
 
 DESCRIPTION:
-An invisible, indestructible entity where monsters will spawn after pre-game ends in Invasion mode. Monsters that spawn from this entity will automatically look for and follow navigational points.
+An invisible, indestructible entity where monsters will spawn after pre-game ends in Invasion mode. Monsters that spawn from this entity will automatically look for and follow navigational points. The style parameter is optional, and forces a particular set of monsters to spawn, overriding any defaults. If style is not set, then the game will decide what to spawn.
 
 PROPERTIES:
 classname
 angle - yaw angle monster will face when spawned
 origin - the exact location where the entity will be placed in the map
 count - number of frames of invincibility and quad damage monster will spawn with; there are 10 frames per second, so 1 second of quad+invin is 10 frames
+style - 1=spawn only flying monsters, 2=spawn only easy mode monsters, 3=spawn only hard mode monsters
 
 EXAMPLE:
 {
