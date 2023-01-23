@@ -17,7 +17,7 @@ PROPERTIES:
 * angle - yaw angle player will face when spawned
 * origin - the exact location where the entity will be placed in the map
 
-EXAMPLE:
+EXAMPLE:  
 {  
 "angle" "180"  
 "origin" "3632 -2244 408"  
@@ -39,13 +39,13 @@ PROPERTIES:
 * count - number of frames of invincibility and quad damage monster will spawn with; there are 10 frames per second, so 1 second of quad+invin is 10 frames
 * style - 1=spawn only flying monsters, 2=spawn only easy mode monsters, 3=spawn only hard mode monsters
 
-EXAMPLE:
-`{`
-`"angle" "0"`
-`"origin" "15 -2543 263"`
-`"classname" "info_monster_invasion"`
-`"count" "20"`
-`}`
+EXAMPLE:  
+{  
+"angle" "0"  
+"origin" "15 -2543 263"  
+"classname" "info_monster_invasion"  
+"count" "20"  
+}  
 
 # inv_defenderspawn
 SIZE:
@@ -62,15 +62,15 @@ PROPERTIES:
 * style - using any non-zero number will  tell the spawned monster to stand ground
 * sounds - the monster type (mtype) to spawn (1=gunner, 2=parasite, 3=bitch, 4=brain, 5=medic, 6=tank, 7=mutant, 8=gladiator, 9=berserker, 10=soldier, 11=enforcer/infantry, 12=flyer, 13=floater, 14=hover)
 
-EXAMPLE:
-`{`
- `"classname" "inv_defenderspawn"`
- `"angle" "180"`
- `"count" "20"`
- `"style" "1"`
- `"sounds" "6"`
- `"origin" "3360 64 -408"`
-`}`
+EXAMPLE:  
+{  
+ "classname" "inv_defenderspawn"  
+ "angle" "180"  
+ "count" "20"  
+ "style" "1"  
+ "sounds" "6"  
+ "origin" "3360 64 -408"  
+}  
 
 # navi_monster_invasion
 
@@ -86,22 +86,22 @@ PROPERTIES:
 * targetname - the name of this navi, used by other navis to point to it
 * target - the name of a different navi; when monsters reach this navi, they will then move to the next navi as defined by "target"; if this value is null, then the monster will assume they have reached their final destination, and will ignore all other navis and stand idle until an enemy is found
 
-EXAMPLE:
-** This is an example of 3 navis chained together, with n1 being the start and n3 being the end
-`{`
-`"origin" "2680 -3433 391"`
-`"targetname" "n1"`
-`"target" "n2"`
-`"classname" "navi_monster_invasion"`
-`}`
-`{`
-`"origin" "2813 -3073 391"`
-`"targetname" "n2"`
-`"target" "n3"`
-`"classname" "navi_monster_invasion"`
-`}`
-`{`
-`"origin" "3542 -3035 391"`
-`"targetname" "n3"`
-`"classname" "navi_monster_invasion"`
-`}`
+EXAMPLE:  
+** This is an example of 3 navis chained together, with n1 being the start and n3 being the end  
+{  
+"origin" "2680 -3433 391"  
+"targetname" "n1"  
+"target" "n2"  
+"classname" "navi_monster_invasion"  
+}  
+{  
+"origin" "2813 -3073 391"  
+"targetname" "n2"  
+"target" "n3"  
+"classname" "navi_monster_invasion"  
+}  
+{  
+"origin" "3542 -3035 391"  
+"targetname" "n3"  
+"classname" "navi_monster_invasion"  
+}  
