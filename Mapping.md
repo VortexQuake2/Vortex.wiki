@@ -5,8 +5,8 @@ Vortex Invasion Mode, Special Map Entity List
 
 SIZE:
 ** This entity is the size of a standard player spawn, and **should be placed 25 units off the floor, and at least 32 units away from any walls**.
-```mins -32, -32, -24
-maxs 32, 32, -16```
+mins -32, -32, -24
+maxs 32, 32, -16
 
 DESCRIPTION:
 This is a destructible entity that spawns with 1000hp and is used as player spawn points in Invasion mode. The spawns will only spawn players once every few seconds, and will not spawn anyone if they are currently occupied. If no spawns are available when a player dies, then they will stay dead until a spawn is available. Players must defend these spawns at all costs. If all of them are destroyed, the map immediately ends and no bonus points are awarded. If the timelimit is reached on a map, then players gain bonus experience proportional to the number of spawn points that are still alive. For example, if 2/4 spawns are still alive at the end of the map, then players are awarded 50% of the maximum bonus points.
